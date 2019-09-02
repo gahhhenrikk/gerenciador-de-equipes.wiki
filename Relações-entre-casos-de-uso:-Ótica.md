@@ -1,1 +1,1 @@
-Imagem aqui 
+![Relações entre casos de uso](https://github.com/gahhhenrikk/gerenciador-de-equipes/blob/master/fluxograma-otico.jpeg)
