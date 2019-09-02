@@ -13,5 +13,5 @@ _Um gerenciador de equipes para um técnico/treinador_
 ## Pós-condições
 - Vincular equipe, vincular tipo de esporte, cadastrar atletas e criar e gerenciar planos de treino/estratégias.
 - Fluxo Principal
-  1	O fluxo principal inicia quando o técnico/treinador realiza seu cadastro o sistema.
-  2	O técnico/treinador irá vincular sua equipe, tipo de esporte e cadastrar os atletas no sistema.
+  - O fluxo principal inicia quando o técnico/treinador realiza seu cadastro o sistema.
+  - O técnico/treinador irá vincular sua equipe, tipo de esporte e cadastrar os atletas no sistema.
