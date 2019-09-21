@@ -23,6 +23,7 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
   * No passo 2, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
   * No passo 3, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
 
+***
 
 ### Nome do caso de uso: Gerenciar Estratégia Equipe
 > Este caso de uso representa o gerenciamento de estratégia. O gerenciamento se inicia após o Técnico/Treinador vincular a equipe no sistema.
@@ -43,6 +44,8 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
   * No passo 2, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
   * No passo 3, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
 
+***
+
 ### Nome do caso de uso: Criar plano de treino
 > Este caso de uso representa a criação de um plano de treino. A criação do treino se inicia após o Técnico/Treinador vincular a equipe no sistema.
  - Atores: 
@@ -62,3 +65,51 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
 #### Fluxo Alternativo:
   * No passo 1, se o usuário não quiser realizar o cadastro do técnico, pula para o passo 2. Não é obrigatório realizar o cadastro do técnico naquele momento, pode ser feito depois.
   * No passo 3, o sistema só habilita a criação do plano de estratégia após realizar o passo 2. 
+
+***
+
+### Nome do caso de uso : Criar plano de estratégia
+> Este caso de uso representa a criação de um plano de estratégia. A criação do treino se inicia após o Técnico/Treinador vincular a equipe no sistema.
+- Atores: 
+  - Técnico/Treinador.
+#### Pré-Condições: 
+> A equipe estar vinculada.  
+#### Pós-Condições: 
+> Plano de estratégia criado. 	
+#### Requisitos especiais: 
+> Nenhum
+#### Fluxo Básico:
+   1. O técnico/treinador realiza o cadastro no sistema com seus dados.
+   2. O técnico/treinador vincula sua equipe, inserindo nome da equipe, atletas, etc.
+   3. O sistema habilita a criação de um plano de estratégia.
+   4. O técnico/treinador cria um plano de estratégias específico para a equipe.
+   5. O sistema salva automaticamente o plano de estratégia criado, e fica disponível no dashboard para o gerenciamento.
+#### Fluxo Alternativo:
+  * No passo 1, se o usuário não quiser realizar o cadastro do técnico, pula para o passo 2. Não é obrigatório realizar o cadastro do técnico naquele momento, pode ser feito depois.
+  * No passo 3, o sistema só habilita a criação do plano de estratégia após realizar o passo 2.
+
+***
+
+### Nome do caso de uso: Cadastrar Técnico/Treinador
+> Este caso de uso representa o cadastro do Técnico/Treinador, que será o responsável por usar e gerenciar o sistema.
+ - Atores: 
+   - Técnico/Treinador.
+#### Pré-Condições: 
+> Vincular a equipe.
+#### Pré-Condições: 
+> Técnico/treinador cadastrado
+#### Requisitos especiais: 
+> Nenhum
+#### Fluxo Básico:
+   1. O técnico/treinador irá inserir seus dados para se cadastrar no sistema
+   2. O sistema verifica se todos dados foram completados e verifica se está correto
+   3. O técnico/treinador finaliza seu cadastro
+   4. O sistema salva os dados do técnico/treinador
+   5. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo
+#### Fluxo Alternativo:
+  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar 
+  * O processo após estiver tudo correto.
+
+***
+
+
