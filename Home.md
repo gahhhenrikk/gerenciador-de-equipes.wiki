@@ -19,8 +19,8 @@ _Um gerenciador de equipes para um técnico/treinador_
   3. O técnico/treinador escolhe o plano de treino que quer gerenciar
   4. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo.
 #### Fluxo Alternativo:
-No passo 2, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
-No passo 3, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
+  * No passo 2, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
+  * No passo 3, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
 
 
 ### Nome do caso de uso: Gerenciar Estratégia Equipe
@@ -39,8 +39,8 @@ No passo 3, caso não estiver feito nenhum plano de treino, não estará dispon�
   3. O técnico/treinador escolhe o plano de treino que quer gerenciar
   4. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo	
 #### Fluxo Alternativo:
-No passo 2, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
-No passo 3, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
+  * No passo 2, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
+  * No passo 3, caso não estiver feito nenhum plano de treino, não estará disponível nada no dashboard.
 
 ### Nome do caso de uso: Criar plano de treino
 > Este caso de uso representa a criação de um plano de treino. A criação do treino se inicia após o Técnico/Treinador vincular a equipe no sistema.
@@ -59,8 +59,8 @@ No passo 3, caso não estiver feito nenhum plano de treino, não estará dispon�
   4. O técnico/treinador cria um plano de treino específico para a equipe.
   5. O sistema salva automaticamente o plano de treino criado, e fica disponível no dashboard para o gerenciamento.
 #### Fluxo Alternativo:
-No passo 1, se o usuário não quiser realizar o cadastro do técnico, pula para o passo 2. Não é obrigatório realizar o cadastro do técnico naquele momento, pode ser feito depois.
-No passo 3, o sistema só habilita a criação do plano de estratégia após realizar o passo 2.
+  * No passo 1, se o usuário não quiser realizar o cadastro do técnico, pula para o passo 2. Não é obrigatório realizar o cadastro do técnico naquele momento, pode ser feito depois.
+  * No passo 3, o sistema só habilita a criação do plano de estratégia após realizar o passo 2.
 
 
 
