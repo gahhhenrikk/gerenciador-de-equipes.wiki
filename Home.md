@@ -25,9 +25,11 @@ No passo 3, caso não estiver feito nenhum plano de treino, não estará dispon�
 ### Nome do caso de uso: Gerenciar Estratégia Equipe
 > Este caso de uso representa o gerenciamento de estratégia. O gerenciamento se inicia após o Técnico/Treinador vincular a equipe no sistema.
  - Atores: 
-  - Técnico/Treinador.
-> Pré-Condições: O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  
-> Pós-Condições: O Técnico/Treinador gerencia o plano de estratégia.
+   - Técnico/Treinador.
+#### Pré-Condições: 
+> O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  
+#### Pós-Condições: 
+> O Técnico/Treinador gerencia o plano de estratégia.
 Requisitos especiais: nenhum
 #### Fluxo Básico:
   1. O caso de uso se inicia quando técnico/treinador fez todos os tipos de cadastros e vinculações (O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  )
