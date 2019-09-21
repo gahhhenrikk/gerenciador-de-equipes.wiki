@@ -1,8 +1,9 @@
 Bem vindo ao gerenciador-de-equipes wiki!
 
 # gerenciador-de-equipes
-_Um gerenciador de equipes para um técnico/treinador_
----------------------------------------------------------------------------------------------------
+
+_Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
+***
 ### Nome do caso de uso: Gerenciar treino
 > Este caso de uso representa o gerenciamento do plano de treino. O gerenciamento se inicia após o Técnico/Treinador vincular a equipe no sistema.
  - Ator
@@ -60,7 +61,4 @@ _Um gerenciador de equipes para um técnico/treinador_
    5. O sistema salva automaticamente o plano de treino criado, e fica disponível no dashboard para o gerenciamento.
 #### Fluxo Alternativo:
   * No passo 1, se o usuário não quiser realizar o cadastro do técnico, pula para o passo 2. Não é obrigatório realizar o cadastro do técnico naquele momento, pode ser feito depois.
-  * No passo 3, o sistema só habilita a criação do plano de estratégia após realizar o passo 2.
-
-
-
+  * No passo 3, o sistema só habilita a criação do plano de estratégia após realizar o passo 2. 
