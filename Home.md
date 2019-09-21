@@ -31,7 +31,8 @@ No passo 3, caso não estiver feito nenhum plano de treino, não estará dispon�
 > O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  
 #### Pós-Condições: 
 > O Técnico/Treinador gerencia o plano de estratégia.
-Requisitos especiais: nenhum
+#### Requisitos especiais: 
+> Nenhum
 #### Fluxo Básico:
   1. O caso de uso se inicia quando técnico/treinador fez todos os tipos de cadastros e vinculações (O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  )
   2. O sistema disponibiliza o plano de treino feito e salvo antes 
@@ -48,7 +49,7 @@ No passo 3, caso não estiver feito nenhum plano de treino, não estará dispon�
 #### Pré-Condições: 
 >A equipe estar vinculada.  
 #### Pós-Condições: 
->Plano de treino criado. 	
+> Plano de treino criado. 	
 #### Requisitos especiais: 
 > Nenhum
 #### Fluxo Básico:
