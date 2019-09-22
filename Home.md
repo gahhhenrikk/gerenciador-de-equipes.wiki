@@ -2,16 +2,16 @@ Bem vindo ao gerenciador-de-equipes wiki!
 
 # gerenciador-de-equipes
 
-_Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
+_Um gerenciador de <ins>equipes</ins> para um <ins>técnico/treinador</ins>_
 ***
-### Nome do caso de uso: Gerenciar treino
-> Este caso de uso representa o gerenciamento do plano de treino. O gerenciamento se inicia após o Técnico/Treinador vincular a equipe no sistema.
+### Nome do caso de uso: Gerenciar <ins>treino</ins>
+> Este caso de uso representa o gerenciamento do <ins>plano de treino</ins>. O gerenciamento se inicia após o Técnico/Treinador vincular a <ins>equipe</ins> no <ins>sistema.</ins>
  - Ator
    - Técnico/Treinador
 #### Pré-condições:
-> O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  
+> O Técnico/Treinador estar cadastrado, a equipe e o <ins>esporte</ins> estarem vinculados e os <ins>atletas</ins> estarem cadastrados na equipe.  
 #### Pós-condições:
-> O Técnico/Treinador gerencia o plano de treino.
+> O Técnico/Treinador gerencia o <ins>plano de treino</ins>.
 #### Requisitos Especiais: 
 > Nenhum
 #### Fluxo Básico:
@@ -25,14 +25,14 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
 
 ***
 
-### Nome do caso de uso: Gerenciar Estratégia Equipe
+### Nome do caso de uso: Gerenciar <ins>Estratégia</ins> <ins>Equipe</ins>
 > Este caso de uso representa o gerenciamento de estratégia. O gerenciamento se inicia após o Técnico/Treinador vincular a equipe no sistema.
  - Atores: 
    - Técnico/Treinador.
 #### Pré-Condições: 
 > O Técnico/Treinador estar cadastrado, a equipe e o esporte estarem vinculados e os atletas estarem cadastrados na equipe.  
 #### Pós-Condições: 
-> O Técnico/Treinador gerencia o plano de estratégia.
+> O Técnico/Treinador gerencia o <ins>plano de estratégia</ins>.
 #### Requisitos especiais: 
 > Nenhum
 #### Fluxo Básico:
@@ -154,7 +154,7 @@ o processo após estiver tudo correto.
 
 ***
 
-### Nome do caso de uso : Cadastrar atletas
+### Nome do caso de uso : Cadastrar <ins>atletas</ins>
 > Este caso de uso representa o cadastro de todos atletas da equipe. Se inicia após vincular a equipe.
  - Atores: 
    - Técnico/Treinador.
