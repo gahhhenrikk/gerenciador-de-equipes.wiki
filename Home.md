@@ -112,4 +112,26 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
 
 ***
 
+### Nome do caso de uso: Vincular equipe
+> Este caso de uso representa a vinculação da equipe. Se inicia após realizar o cadastro do Técnico/Treinador.
+ - Atores: 
+   - Técnico/Treinador.
+#### Pré-Condições: 
+> Atletas cadastrados e tipo de esporte vinculado.
+#### Pós-Condições:
+> Equipe vinculada 
+#### Requisitos especiais: 
+> Nenhum
+#### Fluxo Básico:
+   1. O técnico/treinador vincula sua equipe, inserindo nome da equipe, atletas, etc.
+   2. O sistema verifica se todos dados foram completados e verifica se está correto
+   3. O técnico/treinador finaliza o cadastro da equipe
+   4. O sistema vincula a equipe e salva os dados cadastrados.
+   5. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo	
+#### Fluxo Alternativo:
+  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar 
+  * o processo após estiver tudo correto.
+
+***
+
 
