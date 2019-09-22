@@ -107,8 +107,7 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
    4. O sistema salva os dados do técnico/treinador
    5. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo
 #### Fluxo Alternativo:
-  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar 
-  * O processo após estiver tudo correto.
+  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar processo após estiver tudo correto.
 
 ***
 
@@ -129,9 +128,54 @@ _Um gerenciador de <ins>equipes</ins> para um técnico/treinador_
    4. O sistema vincula a equipe e salva os dados cadastrados.
    5. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo	
 #### Fluxo Alternativo:
-  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar 
-  * o processo após estiver tudo correto.
+  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar o processo após estiver tudo correto.
 
 ***
+
+#### Nome do caso de uso : Vincular tipo de esporte
+> Este caso de uso representa a vinculação do tipo de esporte (qualquer esporte). Se inicia após vincular a equipe.
+ - Atores: 
+   - Técnico/Treinador.
+#### Pré-Condições: 
+> A equipe precisa estar vinculada.
+#### Pós-Condições: 
+> Tipo de esporte vinculado.
+#### Requisitos especiais: 
+> Nenhum
+#### Fluxo Básico:
+   1. O caso de uso se inicia quando técnico/treinador entra na tela de vincular o tipo de esporte e realiza o cadastro (tipo de esporte)
+   2. O sistema verifica se todos dados foram completados e verifica se está correto
+   3. O técnico/treinador finaliza o cadastro do tipo de esporte
+   4. O sistema vincula o tipo de esporte na equipe
+   5. O sistema possibilita usuário buscar, inserir, alterar e deletar os dados do mesmo	
+#### Fluxo Alternativo:
+  * No passo 2, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar 
+o processo após estiver tudo correto.
+
+***
+
+### Nome do caso de uso : Cadastrar atletas
+> Este caso de uso representa o cadastro de todos atletas da equipe. Se inicia após vincular a equipe.
+ - Atores: 
+   - Técnico/Treinador.
+#### Pré-Condições: 
+> A equipe precisa estar vinculada.
+#### Pós-Condições:  
+> Atletas cadastrados na equipe.
+#### Requisitos especiais: 
+> Nenhum
+#### Fluxo Básico:
+   1. O caso de uso se inicia quando técnico/treinador entra na tela de cadastrar atletas da equipe
+   2. O sistema pede as informações básicas do atleta para realizar o cadastro
+   3. O sistema verifica se todos dados foram completados e verifica se está correto
+   4. O técnico/treinador finaliza o cadastro de atletas
+   5. O sistema salva os atletas e vincula os mesmos na equipe.
+#### Fluxo Alternativo:
+  * No passo 1, o usuário tem a opção de cadastrar depois, ou no momento que estiver na tela de cadastro principal.
+  * No passo 3, caso estiver incorreto ou faltando dados, o sistema irá mostrar um aviso para concertar, só irá continuar o processo após estiver tudo correto.
+
+***
+
+
 
 
